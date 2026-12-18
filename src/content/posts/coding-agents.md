@@ -5,7 +5,6 @@ description: >-
   Reflections on how profoundly my workflow has changed with coding
   agents.
 featured: true
-justifyText: true
 draft: false
 tags:
   - engineering
